@@ -1,0 +1,19 @@
+﻿@model List<string>
+@{
+    var selectedCountries = ViewBag.SelectedCountries as List<string>;
+}
+
+<select name="country" class="form-control">
+    @foreach (var country in Model)
+    {
+        if (selectedCountries.Contains(country))
+        {
+            <option value="@country" selected>@country</option>
+        }
+        else
+        {
+            <option value="@country">@country</option>
+        }
+    }
+</select>
+

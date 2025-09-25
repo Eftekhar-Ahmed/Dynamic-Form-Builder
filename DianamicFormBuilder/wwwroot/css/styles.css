@@ -1,0 +1,171 @@
+﻿html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    padding: 25px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.section-box {
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    background: #fff;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+h2, h3, h4 {
+    text-align: center;
+    color: #333;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+}
+
+input[type="text"], select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.form-button {
+    width: 120px; 
+    padding: 10px 0;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+#btnAddDropdown {
+    background: #28a745;
+}
+
+#btnSubmit {
+    background: #007bff;
+}
+
+#btnClearForm {
+    background: #dc3545;
+}
+
+#formsTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+    #formsTable th,
+    #formsTable td {
+        border: 1px solid #ddd;
+        padding: 10px;
+    }
+
+    #formsTable th {
+        background-color: #f8f9fa;
+        text-align: center;
+    }
+
+       
+        #formsTable th:first-child {
+            text-align: left;
+        }
+
+    
+    #formsTable td:nth-child(2) {
+        text-align: left;
+    }
+
+   
+    #formsTable th:last-child,
+    #formsTable td:last-child {
+        text-align: center;
+        width: 120px; 
+    }
+
+    #formsTable button {
+        padding: 5px 10px;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+
+.preview-field {
+    margin-bottom: 10px;
+}
+
+#formPreview {
+    margin-top: 20px;
+    border-top: 1px solid #ccc;
+    padding-top: 15px;
+}
+
+
+.field-box {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    background: #fafafa;
+}
+
+.field-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+    .field-top label {
+        font-weight: bold;
+    }
+
+.removeField {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.field-content label {
+    display: block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+
+.field-content input[type="text"],
+.field-content select {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}

@@ -1,0 +1,42 @@
+﻿@model List<FormDetails.FormField>
+@{
+    ViewBag.Title = "Preview Form";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 rounded-3">
+        <div class="card-header bg-primary text-white">
+            <h4 class="mb-0">@ViewBag.FormTitle</h4>
+        </div>
+        <div class="card-body p-4">
+
+            @foreach (var field in Model)
+            {
+                <div class="mb-3">
+                    <label class="form-label fw-bold">
+                        @field.Label
+                        @if (field.Required)
+                        {
+                            <span class="text-danger">*</span>
+                        }
+                    </label>
+
+                    @if (!string.IsNullOrEmpty(field.Option))
+                    {
+                        <select class="form-select" disabled>
+                            <option selected>@field.Option</option>
+                        </select>
+                    }
+                    else
+                    {
+                        <input type="text" class="form-control" disabled placeholder="(No option selected)" />
+                    }
+                </div>
+            }
+
+        </div>
+        <div class="card-footer text-end">
+            <a href="/Home" class="btn btn-secondary">Back</a>
+        </div>
+    </div>
+</div>
